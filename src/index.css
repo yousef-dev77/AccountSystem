@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Falcon ERP Design System - Modern Business UI */
+    --background: 0 0% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    /* Primary: #005B96 - Elegant Blue */
+    --primary: 203 100% 29%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: #00A8E8 - Bright Sky Blue */
+    --secondary: 197 100% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Accent: #FFD166 - Warm Golden Yellow */
+    --accent: 43 100% 70%;
+    --accent-foreground: 215 25% 15%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 203 100% 29%;
+
+    --radius: 0.625rem;
+
+    /* Sidebar Colors */
+    --sidebar-background: 203 100% 29%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 197 100% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 203 100% 24%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 203 100% 24%;
+    --sidebar-ring: 197 100% 45%;
+
+    /* Success */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning */
+    --warning: 43 100% 70%;
+    --warning-foreground: 215 25% 15%;
+  }
+
+  .dark {
+    --background: 215 28% 12%;
+    --foreground: 0 0% 98%;
+
+    --card: 215 25% 15%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 215 25% 15%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 197 100% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 203 100% 35%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 43 100% 70%;
+    --accent-foreground: 215 25% 15%;
+
+    --muted: 215 25% 20%;
+    --muted-foreground: 215 20% 65%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 197 100% 45%;
+
+    --sidebar-background: 215 28% 10%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 197 100% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 25% 18%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 215 25% 18%;
+    --sidebar-ring: 197 100% 45%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 43 100% 70%;
+    --warning-foreground: 215 25% 15%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    direction: rtl;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Cairo', 'Inter', sans-serif;
+  }
+
+  /* RTL adjustments for common patterns */
+  [dir="rtl"] .space-x-4 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 1;
+  }
+
+  [dir="rtl"] .space-x-2 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 1;
+  }
+
+  [dir="rtl"] .space-x-1 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 1;
+  }
+}
